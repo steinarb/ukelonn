@@ -15,7 +15,7 @@ package no.priv.bang.ukelonn.web.frontend;
  * under the License.
  */
 
-import javax.servlet.Servlet;
+import jakarta.servlet.Servlet;
 
 import org.osgi.service.component.annotations.Component;
 import org.osgi.service.http.whiteboard.propertytypes.HttpWhiteboardContextSelect;

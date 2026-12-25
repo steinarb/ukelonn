@@ -15,7 +15,7 @@
  */
 package no.priv.bang.ukelonn.web.security;
 
-import javax.servlet.Filter;
+import jakarta.servlet.Filter;
 
 import org.apache.shiro.config.Ini;
 import org.apache.shiro.realm.Realm;

@@ -27,7 +27,7 @@ import java.util.Collections;
 import java.util.List;
 
 import javax.sql.DataSource;
-import javax.ws.rs.InternalServerErrorException;
+import jakarta.ws.rs.InternalServerErrorException;
 
 import org.junit.jupiter.api.Test;
 
