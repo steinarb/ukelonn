@@ -1,5 +1,6 @@
+package no.priv.bang.ukelonn.tests;
 /*
- * Copyright 2016-2024 Steinar Bang
+ * Copyright 2016-2025 Steinar Bang
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -13,7 +14,6 @@
  * See the License for the specific language governing permissions and limitations
  * under the License.
  */
-package no.priv.bang.ukelonn.tests;
 
 import static org.ops4j.pax.exam.CoreOptions.*;
 import static org.ops4j.pax.exam.karaf.options.KarafDistributionOption.*;
@@ -43,7 +43,13 @@ public class UkelonnServiceIntegrationTest extends KarafTestSupport {
             .type("xml")
             .classifier("features");
         var options = new Option[] {
-            features(ukelonnFeatureRepo)
+            features(ukelonnFeatureRepo),
+            editConfigurationFileExtend(
+                "etc/org.ops4j.pax.url.mvn.cfg",
+                "org.ops4j.pax.url.mvn.repositories",
+                ",https://maven.bang.priv.no/repository/@id=bang-priv-no"
+            )
+
         };
         return Stream.of(super.config(), options).flatMap(Stream::of).toArray(Option[]::new);
     }

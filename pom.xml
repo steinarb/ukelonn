@@ -57,6 +57,13 @@
         <sonar.coverage.jacoco.xmlReportPaths>${project.basedir}/../jacoco-coverage-report/target/site/jacoco-aggregate/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
     </properties>
 
+    <repositories>
+        <repository>
+            <id>bang-priv-no</id>
+            <url>https://maven.bang.priv.no/repository/</url>
+        </repository>
+    </repositories>
+
     <dependencyManagement>
         <dependencies>
             <dependency>
