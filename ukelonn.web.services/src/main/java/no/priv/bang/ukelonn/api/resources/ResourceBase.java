@@ -17,9 +17,9 @@ package no.priv.bang.ukelonn.api.resources;
 
 import java.util.Optional;
 
-import javax.ws.rs.InternalServerErrorException;
-import javax.ws.rs.core.MediaType;
-import javax.ws.rs.core.Response;
+import jakarta.ws.rs.InternalServerErrorException;
+import jakarta.ws.rs.core.MediaType;
+import jakarta.ws.rs.core.Response;
 
 import org.apache.shiro.SecurityUtils;
 import org.slf4j.Logger;
