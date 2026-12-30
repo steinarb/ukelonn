@@ -14,7 +14,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Set up maven and Java version
-      uses: s4u/setup-maven-action@fe9761bbfce7135fe7120515f2cf1d98b8dc668a
+      uses: s4u/setup-maven-action@29e36362a78c7b97abb9aa8ee8f0d04a00c3d931
       with:
         java-version: 21
         maven-version: 3.9.11
